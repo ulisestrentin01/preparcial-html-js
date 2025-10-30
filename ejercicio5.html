@@ -1,0 +1,14 @@
+<input type="text" id="inputTexto" placeholder="Escribe algo">
+<button id="validar">Validar</button>
+<p id="mensaje"></p>
+<script>
+document.getElementById('validar').addEventListener("click", function() {
+const mensaje = document.getElementById("mensaje");
+const texto = document.getElementById("inputTexto").value;
+ if (texto === ""){
+    mensaje.textContent = "Error"
+ } else {
+    mensaje.textContent = "Valido"
+ }
+});
+</script>

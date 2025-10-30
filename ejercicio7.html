@@ -1,0 +1,18 @@
+<textarea id="miTexto" rows="4" cols="50" placeholder="Escribe
+aquí..."></textarea>
+<p>Caracteres: <span id="contador">0</span>/100</p>
+<script>
+const texto = document.getElementById("miTexto");
+const contador = document.getElementById("contador");
+
+texto.addEventListener("input", function (){
+    const longitud = this.value.length;
+    contador.textContent = longitud;
+
+    if (longitud>100) {
+        contador.style.color = "red";
+    } else {
+        contador.style.color = "green";
+    }
+})
+</script>

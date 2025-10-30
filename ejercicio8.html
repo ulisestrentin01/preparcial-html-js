@@ -1,0 +1,26 @@
+<input type="text" id="tarea" placeholder="Nueva tarea">
+<button id="agregarTarea">Agregar</button>
+<ul id="listaTareas">
+<li>Tarea 1 <button class="eliminar">X</button></li>
+<li>Tarea 2 <button class="eliminar">X</button></li>
+</ul>
+<script>
+document.getElementById('agregarTarea').addEventListener("click", function() {
+const texto = document.getElementById("tarea").value;
+const li = document.createElement("li");
+li.textContent = texto + " ";
+const button = document.createElement("button");
+button.textContent= "X";
+button.classList.add ("eliminar");
+li.appendChild(button);
+document.getElementById('listaTareas').appendChild(li);
+document.getElementById("tarea").value = "";
+
+document.addEventListener("click", function (e) {
+if (e.target.classList.contains("eliminar")) {
+    e.target.parentElement.remove();
+}
+});
+});
+</script>
+ 

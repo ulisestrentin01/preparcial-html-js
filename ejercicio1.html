@@ -1,0 +1,9 @@
+<p>Contador: <span id="contador">0</span></p>
+<button id="boton">Haz clic</button>
+<script>
+let contador = 0
+document.getElementById("boton").addEventListener("click", function() {
+contador ++;
+document.getElementById("contador").textContent = contador
+});
+</script>

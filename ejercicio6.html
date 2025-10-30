@@ -1,0 +1,25 @@
+<button id="temaOscuro">Tema oscuro</button>
+<button id="temaClaro">Tema claro</button>
+<div id="contenido">
+<h2>Mi contenido</h2>
+<p>Este es un texto de ejemplo.</p>
+</div>
+<style>
+.oscuro { background-color: #333; color: white; }
+.claro { background-color: white; color: black; }
+</style>
+<script>
+const contenido = document.getElementById("contenido");
+const btnOscuro = document.getElementById("temaOscuro");
+const btnClaro = document.getElementById("temaClaro");
+
+btnOscuro.addEventListener("click", function () {
+    contenido.classList.remove("claro");
+    contenido.classList.add("oscuro");
+});
+
+btnClaro.addEventListener("click", function (){
+    contenido.classList.remove("oscuro");
+    contenido.classList.add("claro");
+});
+</script>

@@ -1,0 +1,11 @@
+<input type="text" id="nuevoItem" placeholder="Nuevo elemento">
+<button id="agregar">Agregar</button>
+<ul id="lista"></ul>
+<script>
+document.getElementById('agregar').addEventListener("click", function() {
+const texto = document.getElementById("nuevoItem").value;
+const li = document.createElement("li");
+li.textContent = texto
+document.getElementById('lista').appendChild(li);
+});
+</script>
